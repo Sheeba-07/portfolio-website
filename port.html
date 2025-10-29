@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheeba Mariyam - Java Developer Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #667eea;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #764ba2;
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .contact-info a {
+            color: #667eea;
+            text-decoration: none;
+            padding: 8px 15px;
+            background: #f0f0f0;
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+
+        .contact-info a:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #764ba2;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #764ba2;
+            font-size: 1.3em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .skill-category {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        ul li:before {
+            content: "▹";
+            color: #667eea;
+            font-size: 1.5em;
+            position: absolute;
+            left: 0;
+            top: 3px;
+        }
+
+        .project-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid #764ba2;
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateX(10px);
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+        }
+
+        .tech-stack {
+            color: #667eea;
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th {
+            background: #667eea;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:hover {
+            background: #f8f9fa;
+        }
+
+        .experience-badge {
+            background: #764ba2;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .skills-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://media.licdn.com/dms/image/v2/D4D03AQEpwwJFRCBKpw/profile-displayphoto-shrink_800_800/B4DZawL6DDHEAg-/0/1746712634338?e=1762992000&v=beta&t=QuRWxKqmmU5Lgm_-rGFGm_dlyPHJGiqplLa16EsAspc" alt="Sheeba Mariyam" class="profile-img" id="profileImage">
+            <h1>Sheeba Mariyam</h1>
+            <p class="subtitle">Java Developer (Fresher) | Full-Stack Enthusiast</p>
+            <div class="contact-info">
+                <a href="mailto:mmariyamsheeba@gmail.com">✉️ Email</a>
+                <a href="tel:8792079359">📱 8792079359</a>
+                <a href="https://linkedin.com/in/sheebamariyam" target="_blank">💼 LinkedIn</a>
+                <a href="https://github.com/Sheeba-07" target="_blank">💻 GitHub</a>
+            </div>
+        </header>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I'm Sheeba Mariyam, a motivated Information Science Engineering student at Jain Institute of Technology. I am passionate about creating innovative technological solutions that make a real-world impact. With a strong foundation in Java and full-stack development, I love building dynamic web applications that solve practical problems.</p>
+            <p>My journey in tech has been driven by curiosity and a desire to learn. From participating in intensive hackathons to developing comprehensive management systems, I thrive in environments that challenge me to think creatively and code efficiently. I'm eager to apply my skills in modern web technologies and database systems to contribute to exciting projects in the tech industry.</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Degree/Level</th>
+                        <th>Institution</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>B.E Information Science Engineering</strong></td>
+                        <td>Jain Institute Of Technology</td>
+                        <td>2023 – 2027</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pre-University (Science)</strong></td>
+                        <td>Vidhyabharthi (Sir M V) PU College</td>
+                        <td>2021 – 2023</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>Java, Python, C</li>
+                        <li>HTML, CSS, JavaScript</li>
+                        <li>PHP, MySQL, Firebase</li>
+                        <li>OOP & Data Structures</li>
+                        <li>DBMS & Database Design</li>
+                        <li>VS Code, IntelliJ IDEA</li>
+                        <li>GitHub & Version Control</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Leadership & Communication</li>
+                        <li>Problem Solving</li>
+                        <li>Critical Thinking</li>
+                        <li>Team Collaboration</li>
+                        <li>Adaptability</li>
+                        <li>Time Management</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            
+            <div class="project-card">
+                <h3>Library Management System</h3>
+                <p class="tech-stack">Tech Stack: PHP, MySQL, HTML, CSS, JavaScript</p>
+                <p>Built a dynamic web-based library management application to automate book issue/return, student record tracking, and CRUD operations, improving process efficiency for 500+ records.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>VTU Notes</h3>
+                <p class="tech-stack">Tech Stack: PHP, MySQL, HTML, CSS, JavaScript</p>
+                <p>Developed a responsive web-based platform for uploading and filtering study materials, integrated module-specific database operations, and served 200+ students with efficient content access.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Office Management System</h3>
+                <p class="tech-stack">Tech Stack: PHP, MySQL, HTML, CSS, JavaScript</p>
+                <p>Engineered a centralized office management solution for employee records, task management, and resource tracking, boosting operational efficiency by 60% with RBAC and automation.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Alumni Portal</h3>
+                <p class="tech-stack">Tech Stack: PHP, MySQL, HTML, CSS, JavaScript</p>
+                <p>Created an interactive alumni portal to enable alumni profiles, event updates, and networking, connecting 300+ graduates with the institution through responsive design.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Hostel Management System</h3>
+                <p class="tech-stack">Tech Stack: PHP, MySQL, HTML, CSS, JavaScript</p>
+                <p>Developed a web-based hostel management system to manage room allocation, student details, and fee tracking, streamlining administration for 150+ hostel residents.</p>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <h3>SRISHTI 2025 Hackathon – Acharya College, Bangalore</h3>
+            <span class="experience-badge">May 2025</span>
+            <p>Participated in a 36-hour hackathon focused on innovative tech solutions. Built a Healthcare Chatbot using Dhwani API for instant medical support, demonstrating rapid prototyping and problem-solving skills under pressure.</p>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 Sheeba Mariyam. All rights reserved.</p>
+            <p>📍 Davangere, Karnataka, India</p>
+        </footer>
+    </div>
+</body>
+</html>
